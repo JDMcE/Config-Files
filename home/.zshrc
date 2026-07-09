@@ -347,13 +347,12 @@ export LESS_TERMCAP_se=$'\E[0m'        # reset reverse video
 export LESS_TERMCAP_us=$'\E[1;32m'     # begin underline
 export LESS_TERMCAP_ue=$'\E[0m'        # reset underline
 
-# Language settings
-export LANG=en_US.UTF-8
-export LC_ALL=en_US.UTF-8
 
 # PATH additions (adjust as needed)
 # export PATH="$HOME/bin:$HOME/.local/bin:$PATH"
 export PATH="$HOME/.config/emacs/bin:$PATH"
+export PATH=$PATH:/usr/local/go/bin
+export PATH=${PATH}:`go env GOPATH`/bin
 # ============================================================================
 # CUSTOM ADDITIONS
 # ============================================================================
